@@ -1,8 +1,13 @@
-#btr{
-    color:white;
-    background-color: skyblue;
+#btn{
+  color: white;
+  background-color: skyblue;
 }
-#btr:hover{
-     color:white;
-    background-color: black;
+#btn:hover{
+  color: white;
+  background-color: black;
+}
+
+.change{
+  background-color: black;
+  color: white;
 }
