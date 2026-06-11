@@ -1,0 +1,8 @@
+#btr{
+    color:white;
+    background-color: skyblue;
+}
+#btr:hover{
+     color:white;
+    background-color: black;
+}
